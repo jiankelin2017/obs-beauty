@@ -1,7 +1,7 @@
 ---
 doc_type: README
 title: OBS 美颜 GPU 版
-version: 0.3.10
+version: 0.3.11
 last_updated: 2027-01-01
 applies_to: 1.0.0
 repo_baseline: 914f388
@@ -26,7 +26,7 @@ GPU 人脸美颜 OBS 滤镜 · 源 ID `obs_beauty_filter` · 当前版本 **1.0.
 
 ## 安装
 
-1. 关闭 OBS，双击 `07_安装包/Setup.exe`；或从 [Releases v1.0.0](https://github.com/jiankelin2017/obs-beauty-gpu/releases/tag/v1.0.0) 下载 `OBS-Beauty-Setup-1.0.0.exe`
+1. 关闭 OBS，双击 `07_安装包/Setup.exe`；或从 [Releases v1.0.0](https://github.com/jiankelin2017/obs-beauty/releases/tag/v1.0.0) 下载 `OBS-Beauty-Setup-1.0.0.exe`
 2. 启用：源 → 滤镜 → `+` → **Beauty (GPU)**；顶部菜单栏「美颜」为参数面板入口
 3. 卸载：再次双击 `Setup.exe`（插件 / 面板 / 注册表一并清除）
 
