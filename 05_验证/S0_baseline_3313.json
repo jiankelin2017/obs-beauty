@@ -1,0 +1,50 @@
+{
+  "1280x720": {
+    "n": 20,
+    "tot": 0.735,
+    "tr": 0.49,
+    "dl": 0.49,
+    "up": 0.0,
+    "pr": 0.24,
+    "cover": 0.0,
+    "align": 13.0,
+    "gonly": 180,
+    "gskip": 0,
+    "tskip": 0,
+    "gate": "A+C",
+    "tol_transfer": 0.15,
+    "tol_engine_pct": null
+  },
+  "1920x1080": {
+    "n": 20,
+    "tot": 0.645,
+    "tr": 0.24,
+    "dl": 0.24,
+    "up": 0.0,
+    "pr": 0.4,
+    "cover": 0.0,
+    "align": 13.0,
+    "gonly": 180,
+    "gskip": 0,
+    "tskip": 0,
+    "gate": "A+C",
+    "tol_transfer": 0.15,
+    "tol_engine_pct": null
+  },
+  "3840x2160": {
+    "n": 20,
+    "tot": 1.775,
+    "tr": 0.445,
+    "dl": 0.445,
+    "up": 0.0,
+    "pr": 1.35,
+    "cover": 0.0,
+    "align": 13.0,
+    "gonly": 180,
+    "gskip": 0,
+    "tskip": 0,
+    "gate": "A+C",
+    "tol_transfer": 0.15,
+    "tol_engine_pct": null
+  }
+}

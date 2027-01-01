@@ -1,0 +1,34 @@
+{
+  "1280x720": {
+    "n": 5,
+    "tot": 1.21,
+    "tr": 0.99,
+    "dl": 0.99,
+    "up": 0.0,
+    "pr": 0.22,
+    "cover": 0.0,
+    "align": 13.0,
+    "gonly": 180,
+    "gskip": 0,
+    "tskip": 0,
+    "gate": "A+C",
+    "tol_transfer": 0.15,
+    "tol_engine_pct": null
+  },
+  "3840x2160": {
+    "n": 5,
+    "tot": 1.95,
+    "tr": 0.74,
+    "dl": 0.74,
+    "up": 0.0,
+    "pr": 1.21,
+    "cover": 0.0,
+    "align": 13.0,
+    "gonly": 180,
+    "gskip": 0,
+    "tskip": 0,
+    "gate": "A+C",
+    "tol_transfer": 0.15,
+    "tol_engine_pct": null
+  }
+}
