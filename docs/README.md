@@ -1,7 +1,7 @@
 ---
 doc_type: README
 title: OBS 美颜 GPU 版
-version: 0.3.8
+version: 0.3.9
 last_updated: 2027-01-01
 applies_to: 1.0.0
 repo_baseline: 914f388
@@ -29,7 +29,6 @@ supersedes: 无
 也可从 [Releases v1.0.0](https://github.com/jiankelin2017/obs-beauty-gpu/releases/tag/v1.0.0) 下载 `OBS-Beauty-Setup-1.0.0.exe`（同一文件、同一 MD5）。
 当前包 **1.0.0**，15,257,600 B，MD5 `A652E20D035C6A96C5E0F1317C92DACC`，
 自带 `onnxruntime.dll`、YuNet、可选 66 点模型与顶部「美颜」参数面板。
-版本号规则：`主.中.末`（末位 0–9 逐次 +1，9 后进中位；中位 0–999，999 后进首位；首位仅大更新 / 不兼容才 +1）。
 
 启用：源 → 滤镜 → `+` → **Beauty (GPU)**；顶部菜单栏「美颜」为参数面板入口。
 
