@@ -1,7 +1,7 @@
 ---
 doc_type: INDEX
 title: 文档总表
-version: 0.1.17
+version: 0.1.18
 last_updated: 2027-01-01
 applies_to: 1.0.0
 repo_baseline: 914f388
@@ -20,7 +20,7 @@ status: Active
 | 主题 | 路径 | 类型 | 状态 | 适用版本 | 维护人 | 最后核对 | 替代 / 归档 |
 |---|---|---|---|---|---|---|---|
 | 现状入口 | [`README.md`](README.md) | README | Active | 1.0.0 | Jian | 2027-01-01 | 替代根 `README.md`、`04_文档/README.md` |
-| 变更记录 | [`CHANGELOG.md`](CHANGELOG.md) | CHANGELOG | Active | 1.0.0 | Jian | 2027-01-01 | 顶部为最新版本变更（3.x 为归档节） |
+| 变更记录 | [`CHANGELOG.md`](CHANGELOG.md) | CHANGELOG | Active | 1.0.0 | Jian | 2027-01-01 | 当前版本变更记录 |
 | 第三方组件与许可 | [`../THIRD-PARTY-NOTICES.md`](../THIRD-PARTY-NOTICES.md) | NOTICES | Active | 3.3.14 | Jian | 2027-01-01 | 登记 ONNX Runtime / YuNet / OpenSeeFace / BiSeNet / MediaPipe / 手部模型的许可、入库与分发状态 |
 | 开发流程与计划 | [`guides/guide-development.md`](guides/guide-development.md) | guides | Active | 3.2.2 | Jian | 2026-11-05 | 原 `04_文档/开发流程与优化计划.md` |
 | 引擎 id 与 GPU 管线判读 | [`reference/reference-engine-id.md`](reference/reference-engine-id.md) | reference | Active | 3.2.2 | Jian | 2026-11-05 | 原根 `GPU_CPU_对比报告.md` |
